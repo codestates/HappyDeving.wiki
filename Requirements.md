@@ -2,7 +2,6 @@ Requirements
 
 <br/>
 <br/>
-<br/>
 
 # Bare minimum
 
@@ -15,7 +14,6 @@ Requirements
 
 강의 페이지 - 강의소개, 수강평, 댓글창(글)
 
-<br/>
 <br/>
 <br/>
 
@@ -36,7 +34,6 @@ Requirements
 
 프로젝트 페이지 -  목록(페이지네이션), 글(깃허브 링크) 
 
-<br/>
 <br/>
 <br/>
 
