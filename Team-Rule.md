@@ -24,9 +24,12 @@
 제목은 명령어로 작성합니다.
 본문은 50자마다 줄을 바꿔주세요.
 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성하세요.
+
+<pre><code>
 예시
 Feat: Add get data api function
 !BREAKING CHANGE: change API arguments
+</code></pre>
 
 # Lint 규칙
 semistandard 를 따릅니다.
@@ -59,8 +62,12 @@ hotfix/#911	메인에 병합
 # PR 제목
 
 [Client] / #88 / edit: readme
+
+
 PR 본문
 아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
+
+
 ### PR 타입(하나 이상의 PR 타입을 선택해주세요)
 -[] 기능 추가
 -[] 기능 삭제
@@ -89,12 +96,12 @@ Issue 제목
 ex) Github 소셜 로그인 기능이 필요합니다.
 
 ### 예상 소요 시간
--[] `0.5h`
--[] `1h`
--[] `1.5h`
--[] `2h`
--[] `2.5h`
--[] `3h`
+- [] `0.5h`
+- [] `1h`
+- [] `1.5h`
+- [] `2h`
+- [] `2.5h`
+- [] `3h`
 
 ### 라벨
 - 예상 소요 시간: `E: 1h`
