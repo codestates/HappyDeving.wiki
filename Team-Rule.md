@@ -35,21 +35,20 @@ Feat: Add get data api function
 semistandard 를 따릅니다.
 주요 규칙
 
-space는 두 칸, 탭 사용 x
-오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
-var 는 사용하지 않습니다.
-키워드 다음엔 스페이스 하나를 띄워주세요.
-더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
-위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
-브랜치 이름 형식
-종류	사용패턴	특징
-main	main	프로덕션 스냅샷
-가장 최신의 배포된 버전
-dev	dev	릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정
-feature	feature/이슈번호-이름
-feature/1-branch-name	dev에 병합
-hotfix	hotfix/이슈번호
-hotfix/#911	메인에 병합
+- space는 두 칸, 탭 사용 x
+- 오직 single quote만 사용, 템플릿 리터럴은 표현식 사용할때만 사용하세요.
+- var 는 사용하지 않습니다.
+- 키워드 다음엔 스페이스 하나를 띄워주세요.
+- 더 많은 정보는 https://standardjs.com/rules.html 를 참고하세요.
+ - 위 링크의 룰에서 오직 한 가지만 예외입니다. 세미 콜론 사용을 허용합니다.
+
+# 브랜치 이름 형식
+|종류|사용패턴|특징|
+|--|---|-----|
+|main|main|프로덕션 스냅샷, 가장 최신의 배포된 버전
+|dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정
+|feature|feature/이슈번호-이름|dev에 병합
+|hotfix|hotfix/이슈번호|메인에 병합
 
 
 # PR 형식
@@ -60,9 +59,9 @@ hotfix/#911	메인에 병합
 작업중, 리뷰 가능 여부를 잘 명시해 주세요. 아직 코드를 작성 중일 때에는 [WiP] (Work in Progress) 를 타이틀 앞에 추가하고, 만약 작업이 끝났으면 이를 제거하고 review-needed 태그를 설정할 수 있습니다. 한 번 작업을 마쳤다고 끝난 것이 아니기 때문에 리뷰를 반영하는 중에도 이 과정을 반복하여 명시해 주세요.
 
 # PR 제목
-
+<pre><code>
 [Client] / #88 / edit: readme
-
+</code></pre>
 
 PR 본문
 아래 형식을 복사해 Github Pull Request 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
@@ -82,11 +81,18 @@ ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
 
 ### 테스트 결과
 ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 동작해야 합니다. 결과물에 대한 스크린샷, GIF, 혹은 라이브 데모가 가능하도록 샘플API를 첨부할 수도 있습니다.
-Issue 형식
-Issue 제목
+
+# Issue 형식
+- Issue 제목
+<pre><code>
 [title] / body
-아래 형식을 복사해 Github Issue 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
+</code></pre>
+
+- 아래 형식을 복사해 Github Issue 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
+
 ### Issue 타입(하나 이상의 Issue 타입을 선택해주세요)
+<pre><code>
+
 -[] 기능 추가
 -[] 기능 삭제
 -[] 버그 수정
@@ -107,10 +113,12 @@ ex) Github 소셜 로그인 기능이 필요합니다.
 - 예상 소요 시간: `E: 1h`
 - 그룹: `client`, `server`
 - 긴급도: `High`, `Middle`, `Low`
+</code></pre>
 
 # 변수 이름 - Camel-case
 clientLogin
-파일 & 생성자 이름 - Pascal-case
+
+# 파일 & 생성자 이름 - Pascal-case
 ClientSide
 
 # node & npm 버전 통일
