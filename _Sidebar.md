@@ -12,5 +12,5 @@
 * [**DB schema**](https://github.com/codestates/Happy_Deving/wiki/DB-schema)
 * [**Wireframe**](https://github.com/codestates/im37project13/wiki/Wireframe)
 * [**UI Design**](https://github.com/codestates/im37project13/wiki/UI-Design)
-* [**Final App View**](https://github.com/codestates/dev-interview-helper/wiki/Final-App-View)
+* [**Final App View**](https://github.com/codestates/Happy_Deving/wiki/Final-App-View)
 * [**API**](https://github.com/codestates/im37project13/wiki/API)
