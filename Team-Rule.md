@@ -120,5 +120,5 @@ clientLogin
 ClientSide
 
 # node & npm 버전 통일
-Node v12.18.2
-NPM v6.14.5
+Node v16.13.0
+NPM v8.3.0
