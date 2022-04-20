@@ -3,4 +3,3 @@
 
 # About
 
-<a href="https://www.flaticon.com/free-icons/devil" title="devil icons">Devil icons created by Pixel perfect - Flaticon</a>
