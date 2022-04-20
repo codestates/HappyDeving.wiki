@@ -5,13 +5,13 @@
 
 
 # Lectures
-<img width="540" alt="image" src="https://user-images.githubusercontent.com/75279575/164156657-8e7b9d84-3835-4e03-87e1-8a04fe778793.png">
+![image](https://user-images.githubusercontent.com/75279575/164157207-65ab44de-1be2-494b-9ba7-ef62578b7086.png)
 
 
 # Studies
-<img width="218" alt="image" src="https://user-images.githubusercontent.com/75279575/164156685-f6fa1532-1748-49f9-89af-aa30809a7fcf.png">
-<img width="208" alt="image" src="https://user-images.githubusercontent.com/75279575/164156728-d9ed0cc4-a962-453b-a72a-a9f57a306478.png">
-<img width="213" alt="스크린샷 2022-04-20 오후 2 27 39" src="https://user-images.githubusercontent.com/75279575/164156887-b0c52242-1918-47bc-85c6-1af148b88a2e.png">
-
+<img width="636" alt="image" src="https://user-images.githubusercontent.com/75279575/164157051-d88a9105-758a-404c-87bb-82abacfe3602.png">
 
 # Projects
+
+<img width="784" alt="image" src="https://user-images.githubusercontent.com/75279575/164156956-634c4295-b4a9-4798-87da-cb7df4877205.png">
+
