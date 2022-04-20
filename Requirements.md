@@ -1,7 +1,5 @@
 Requirements
 
-<br/>
-<br/>
 
 # Bare minimum
 
