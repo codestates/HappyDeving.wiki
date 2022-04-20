@@ -2,7 +2,6 @@ Requirements
 
 # Bare minimum
 
----
 
 로그인(jwt, 소셜 - 깃허브/ 구글, 네이버), 회원가입
 
@@ -14,7 +13,6 @@ Requirements
 
 # Advanced
 
----
 
 로그인 - 이메일 인증 
 
@@ -31,8 +29,6 @@ Requirements
 프로젝트 페이지 -  목록(페이지네이션), 글(깃허브 링크) 
 
 # Nightmare
-
----
 
 프로젝트 - 마크다운, 대댓글, 글쓰기 중 사진 추가
 
