@@ -9,7 +9,7 @@
 
 * [**Tech Stack**](https://github.com/codestates/Happy_Deving/wiki/Tech-Stack)
 * [**Requirements**](https://github.com/codestates/im37project13/wiki/DB-schema)
-* [**DB schema**](https://github.com/codestates/Happy_Deving/wiki/DB-schema)
+* [**DB schema**](https://github.com/codestates/Happy_Deving/wiki/Requirements)
 * [**Wireframe**](https://github.com/codestates/im37project13/wiki/Wireframe)
 * [**Flowcharts**](https://github.com/codestates/Happy_Deving/wiki/Flowcharts)
 * [**UI Design**](https://github.com/codestates/im37project13/wiki/UI-Design)
