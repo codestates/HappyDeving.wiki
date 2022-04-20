@@ -1,5 +1,5 @@
 
-# Bare minimum
+# 🤓 Bare minimum
 
 
 로그인(jwt, 소셜 - 깃허브/ 구글, 네이버), 회원가입
@@ -13,7 +13,7 @@
 <br/>
 <br/>
 
-# Advanced
+# 🤢 Advanced
 
 
 로그인 - 이메일 인증 
@@ -31,7 +31,7 @@
 <br/>
 <br/>
 
-# Nightmare
+# 😈 Nightmare
 
 랜딩 페이지 - 강의 목록 찜 
 
