@@ -119,4 +119,9 @@ ClientSide
 
 # node & npm 버전 통일
 Node v16.13.0
+<br/>
 NPM v8.3.0
+<br/>
+react-router-dom v6
+react v18.0.0
+
