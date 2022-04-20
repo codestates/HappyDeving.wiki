@@ -46,7 +46,7 @@ semistandard 를 따릅니다.
 |--|---|-----|
 |main|main|프로덕션 스냅샷, 가장 최신의 배포된 버전
 |dev|dev|릴리즈 계획에 따라서 Github에서 기본 브랜치로 지정
-|feature|feature/이슈번호-이름|dev에 병합
+|feature|feature/이슈카드번호|dev에 병합
 |hotfix|hotfix/이슈번호|메인에 병합
 
 
@@ -77,8 +77,6 @@ ex) feat/login -> dev
 ### 변경 사항
 ex) 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
 
-### 테스트 결과
-ex) 베이스 브랜치에 포함되기 위한 코드는 모두 정상적으로 동작해야 합니다. 결과물에 대한 스크린샷, GIF, 혹은 라이브 데모가 가능하도록 샘플API를 첨부할 수도 있습니다.
 
 # Issue 형식
 - Issue 제목
