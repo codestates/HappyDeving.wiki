@@ -1,1 +1,1 @@
-Tech Stack
+[Tech Stack](https://media.discordapp.net/attachments/965506579564732419/966145655779250246/Screen_Shot_2022-04-19_at_6.17.37_PM.png)
