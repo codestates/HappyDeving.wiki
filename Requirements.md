@@ -1,5 +1,9 @@
 Requirements
 
+<br/>
+<br/>
+<br/>
+
 # Bare minimum
 
 
@@ -10,6 +14,10 @@ Requirements
 마이페이지 - 회원정보 조회 및 수정, 회원탈퇴 
 
 강의 페이지 - 강의소개, 수강평, 댓글창(글)
+
+<br/>
+<br/>
+<br/>
 
 # Advanced
 
@@ -27,6 +35,10 @@ Requirements
 스터디 모집 페이지 -  글쓰기 : 지도, 모집마감 / 목록 : 페이지네이션 
 
 프로젝트 페이지 -  목록(페이지네이션), 글(깃허브 링크) 
+
+<br/>
+<br/>
+<br/>
 
 # Nightmare
 
