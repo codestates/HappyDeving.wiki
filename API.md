@@ -1,1 +1,1 @@
-[API Document](https://huiyeong.gitbook.io/untitled/)
+[API Document](https://app.gitbook.com/o/niT6ufcio3vaHyx3FMJB/s/UvMDRlDaH4CiE3CYWdcp/reference/api-reference/study)
