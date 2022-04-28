@@ -82,7 +82,7 @@ feat/login -> dev
 
 ### 변경 사항
 로그인 시, 구글 소셜 로그인 기능을 추가했습니다.
-
+</code></pre>
 
 # Issue 형식
 - Issue 제목
