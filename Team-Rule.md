@@ -31,8 +31,21 @@
 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성하세요.
 
 <pre><code>예시
-Feat: Add get data api function
+> "keyword + : + 띄어쓰기 + 기능 관련 "
+- Feat : get data api function
 !BREAKING CHANGE: change API arguments
+
+### Keyword
+- feat : 새로운 기능 추가
+- fix : 버그 수정
+- docs : 문서 수정
+- style : 코드 포맷팅, 세미콜론 누락, 코드 변경이 없는 경우, 디자인 변경시
+- refactor : 코드 리펙토링
+- test : 테스트 코드, 리펙토링 테스트 코드 추가
+- build : 빌드 관련 파일 수정에 대한 커밋
+- chore : 자잘한 수정, 파일 삭제
+- add : 파일 추가
+
 </code></pre>
 
 # Lint 규칙
