@@ -1,4 +1,5 @@
 Final App View
+> 검색 결과 없음
 ![검색결과없음_대](https://user-images.githubusercontent.com/75279575/168736844-38869e0c-3a24-458a-bc45-75eb8e69fed6.gif)
 ![검색모바일_대](https://user-images.githubusercontent.com/75279575/168736856-65cd74fa-b7d3-48e6-9977-30f0455b6e41.gif)
 ![공유카톡_대](https://user-images.githubusercontent.com/75279575/168736861-c76a1bd8-692f-4899-92ff-194a8a04cdf7.gif)
