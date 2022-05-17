@@ -18,8 +18,8 @@
 
 </div>
 </details>
-
-
+<br />
+<br />
 ## 이희영 
 > **Role** : Team Member
 >
@@ -44,7 +44,8 @@
 
 </div>
 </details>
-
+<br />
+<br />
 
 ## 전소미
 > **Role** : Team Member
@@ -71,7 +72,8 @@
 
 </div>
 </details>
-
+<br />
+<br />
 ## 지영서
 > **Role** : Team Leader
 >
