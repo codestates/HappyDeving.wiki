@@ -1,26 +1,145 @@
-Final App View
-> 검색 결과 없음
-![검색결과없음_대](https://user-images.githubusercontent.com/75279575/168736844-38869e0c-3a24-458a-bc45-75eb8e69fed6.gif)
-![검색모바일_대](https://user-images.githubusercontent.com/75279575/168736856-65cd74fa-b7d3-48e6-9977-30f0455b6e41.gif)
-![공유카톡_대](https://user-images.githubusercontent.com/75279575/168736861-c76a1bd8-692f-4899-92ff-194a8a04cdf7.gif)
-![공유트위터_대](https://user-images.githubusercontent.com/75279575/168736863-6bc57e01-d676-4797-95f7-db12b859f97c.gif)
-![공유페북_대](https://user-images.githubusercontent.com/75279575/168736867-63118bf3-ba02-43fc-af0b-11ffe6e2c2eb.gif)
-![공유url_대](https://user-images.githubusercontent.com/75279575/168736868-e6207654-4a55-40ec-be0f-be066bc747f8.gif)
-![댓글달기_대](https://user-images.githubusercontent.com/75279575/168736871-d9b36005-5aa7-4406-a7cf-31c4a6c92076.gif)
-![댓글삭제_대](https://user-images.githubusercontent.com/75279575/168736873-1b5cf26d-ec68-4833-ad31-a04f6db205d0.gif)
-![댓글수정_대](https://user-images.githubusercontent.com/75279575/168736876-337bd43f-c94c-48dc-acad-26aca58a4a47.gif)
-![로그인_대](https://user-images.githubusercontent.com/75279575/168736877-1f34082f-31a8-469f-8649-087dc9c92402.gif)
-![로그인요청_대](https://user-images.githubusercontent.com/75279575/168736881-c0fe4838-01b5-4c2b-b95a-820f89147856.gif)
-![반응형_대](https://user-images.githubusercontent.com/75279575/168736883-1f462a75-228b-41d2-8b79-09c8f6806330.gif)
-![스터디검색_대](https://user-images.githubusercontent.com/75279575/168736887-ab748a55-369e-44b5-b72c-22b9b1aebcb5.gif)
-![스터디글삭제_대](https://user-images.githubusercontent.com/75279575/168736889-9c0fd9ff-22d3-49f4-a477-aed3f8228536.gif)
-![스터디글수정_대](https://user-images.githubusercontent.com/75279575/168736892-7b8d4877-202a-4e47-8eb3-84759e7e33a0.gif)
-![스터디글작성_대](https://user-images.githubusercontent.com/75279575/168736895-96cffd68-e517-443f-8c46-61ab9c14df20.gif)
-![스터디모달클릭_대](https://user-images.githubusercontent.com/75279575/168736900-b5a4e95d-a600-4af8-9dc1-7f7b1c645912.gif)
-![스터디모바일_대](https://user-images.githubusercontent.com/75279575/168736902-9f02df32-f5d1-412d-ba64-c82ebf069bc8.gif)
-![유효성검사_대](https://user-images.githubusercontent.com/75279575/168736906-d503d02a-c0c8-4b50-a4e0-895522249b85.gif)
-![이메일인증_대](https://user-images.githubusercontent.com/75279575/168736909-df53cab4-86c1-4145-a2bd-b1d69022578b.gif)
-![찜하기_대](https://user-images.githubusercontent.com/75279575/168736912-37d29e19-150d-4088-b2ca-081583fe662c.gif)
-![찜해제_대](https://user-images.githubusercontent.com/75279575/168736915-7f1cc837-3d15-4494-a65d-0161fa7ebeda.gif)
-![프로필수정_대](https://user-images.githubusercontent.com/75279575/168736917-b229ef90-91fe-4e2f-9ebf-e61a0c21473d.gif)
-![회원탈퇴_대](https://user-images.githubusercontent.com/75279575/168736919-d19ff3f3-35f4-446a-a5df-a8c4681271b1.gif)
+<details>
+<summary>검색결과없음</summary>
+<div markdown="1">
+
+![검색결과없음_소](https://user-images.githubusercontent.com/75279575/168737239-ca70375f-bf96-4aca-8be0-fc2a179cfc7d.gif)
+
+</div>
+</details>
+
+<details>
+<summary>검색모바일</summary>
+<div markdown="1">
+
+![검색모바일_소](https://user-images.githubusercontent.com/75279575/168737251-c28d040a-89af-477d-bc90-3e3853f88709.gif)
+
+</div>
+</details>
+
+
+<details>
+<summary>공유</summary>
+<div markdown="1">
+
+![공유카톡_소](https://user-images.githubusercontent.com/75279575/168737257-c2844b3a-8976-4335-9aa3-e366652e4fcb.gif)
+![공유트위터_소](https://user-images.githubusercontent.com/75279575/168737261-2f544cea-b2ea-464d-8559-2c70602204a0.gif)
+![공유페북_소](https://user-images.githubusercontent.com/75279575/168737262-d0f45119-94df-4fe0-be2e-3a504dcb1e4d.gif)
+![공유url_소](https://user-images.githubusercontent.com/75279575/168737264-a4d12993-619b-4904-be5c-3f4d07de9db9.gif)
+
+</div>
+</details>
+
+<details>
+<summary>댓글</summary>
+<div markdown="1">
+
+![댓글달기_소](https://user-images.githubusercontent.com/75279575/168737265-f36e4a39-512f-49e5-8e8e-30bdd7f780ac.gif)
+![댓글삭제_소](https://user-images.githubusercontent.com/75279575/168737267-4946c9ed-72c6-4cc0-bb7a-32455b827126.gif)
+![댓글수정_소](https://user-images.githubusercontent.com/75279575/168737269-3c519ba1-2d85-4aee-bd86-1f256915a83a.gif)
+
+</div>
+</details>
+
+<details>
+<summary>로그인</summary>
+<div markdown="1">
+
+![로그인_소](https://user-images.githubusercontent.com/75279575/168737270-1ca152ee-a219-4576-b990-0008892b2346.gif)
+![로그인요청_소](https://user-images.githubusercontent.com/75279575/168737274-da7847f7-1f27-4f27-8d20-fad457736231.gif)
+
+</div>
+</details>
+
+<details>
+<summary>스터디검색</summary>
+<div markdown="1">
+
+![스터디검색_소](https://user-images.githubusercontent.com/75279575/168737279-390858fd-d146-405c-8817-2677df5c84f6.gif)
+
+</div>
+</details>
+
+<details>
+<summary>스터디글</summary>
+<div markdown="1">
+![스터디글삭제_소](https://user-images.githubusercontent.com/75279575/168737282-c8b1a13a-2846-44b4-aa00-28dbd3bbcfb9.gif)
+![스터디글수정_소](https://user-images.githubusercontent.com/75279575/168737286-bdd0a0d0-1307-4d26-89b8-39b1f31db030.gif)
+![스터디글작성_소](https://user-images.githubusercontent.com/75279575/168737287-1bbe40c6-6df0-417e-a4f1-08beff91ea3d.gif)
+
+</div>
+</details>
+
+
+<details>
+<summary>찜하기</summary>
+<div markdown="1">
+![찜하기_소](https://user-images.githubusercontent.com/75279575/168737297-61c6781b-8d91-437a-97be-32802aeb9a46.gif)
+![찜해제_소](https://user-images.githubusercontent.com/75279575/168737298-376e8037-b153-4132-be83-f8dd1739457a.gif)
+</div>
+
+</details>
+
+
+<details>
+<summary>반응형</summary>
+<div markdown="1">
+![반응형_소](https://user-images.githubusercontent.com/75279575/168737275-18ccc135-4416-4b80-96f6-ae655d9b0750.gif)
+</div>
+
+</details>
+
+<details>
+<summary>프로필 수정 / 회원탈토</summary>
+<div markdown="1">
+![프로필수정_소](https://user-images.githubusercontent.com/75279575/168737301-cf2c3ea9-9aa0-468c-bd6a-b7aa3fde20f3.gif)
+![회원탈퇴_소](https://user-images.githubusercontent.com/75279575/168737304-65f18a36-9b85-473e-b387-7ab5f6de4256.gif)
+</div>
+
+</details>
+
+<details>
+<summary>프로필 수정 / 회원탈퇴 </summary>
+<div markdown="1">
+![프로필수정_소](https://user-images.githubusercontent.com/75279575/168737301-cf2c3ea9-9aa0-468c-bd6a-b7aa3fde20f3.gif)
+![회원탈퇴_소](https://user-images.githubusercontent.com/75279575/168737304-65f18a36-9b85-473e-b387-7ab5f6de4256.gif)
+</div>
+
+</details>
+
+<details>
+<summary>유효성 검사</summary>
+<div markdown="1">
+![유효성검사_소](https://user-images.githubusercontent.com/75279575/168737294-17a26a05-3349-4012-bed0-6a5f38b30fb7.gif)
+</div>
+
+</details>
+
+
+<details>
+<summary>이메일 인증</summary>
+<div markdown="1">
+
+![이메일인증_소](https://user-images.githubusercontent.com/75279575/168737295-188d9e40-9419-4ac8-b34d-d196883eaee1.gif)
+
+</div>
+
+</details>
+
+<details>
+<summary>스터디 모달 클릭</summary>
+<div markdown="1">
+
+![스터디모달클릭_소](https://user-images.githubusercontent.com/75279575/168737288-542d64f0-772d-41fc-825f-38f336f8f1af.gif)
+![스터디모바일_소](https://user-images.githubusercontent.com/75279575/168737289-b832ba26-b2e5-476c-845b-885e15b3eca2.gif)
+</div>
+
+</details>
+
+
+
+
+
+
+
+
+
