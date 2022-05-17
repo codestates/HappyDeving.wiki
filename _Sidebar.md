@@ -13,5 +13,5 @@
 * [**Flowcharts**](https://github.com/codestates/Happy_Deving/wiki/Flowcharts)
 * [**UI Design**](https://github.com/codestates/im37project13/wiki/UI-Design)
 * [**Prototype**](https://github.com/codestates/HappyDeving/wiki/Prototype)
-* [**Final App View**](https://github.com/codestates/Happy_Deving/wiki/Final-App-View)
+* [**Final App View**](https://github.com/codestates/HappyDeving/wiki/Final-App-View)
 * [**API**](https://github.com/codestates/im37project13/wiki/API)
