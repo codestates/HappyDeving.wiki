@@ -21,7 +21,9 @@
 <details>
 <summary>유효성 검사</summary>
 <div markdown="1">
+
 ![유효성검사_소](https://user-images.githubusercontent.com/75279575/168737294-17a26a05-3349-4012-bed0-6a5f38b30fb7.gif)
+
 </div>
 
 </details>
@@ -71,6 +73,7 @@
 <details>
 <summary>스터디글</summary>
 <div markdown="1">
+
 ![스터디글삭제_소](https://user-images.githubusercontent.com/75279575/168737282-c8b1a13a-2846-44b4-aa00-28dbd3bbcfb9.gif)
 ![스터디글수정_소](https://user-images.githubusercontent.com/75279575/168737286-bdd0a0d0-1307-4d26-89b8-39b1f31db030.gif)
 ![스터디글작성_소](https://user-images.githubusercontent.com/75279575/168737287-1bbe40c6-6df0-417e-a4f1-08beff91ea3d.gif)
@@ -109,8 +112,10 @@
 <details>
 <summary>찜하기</summary>
 <div markdown="1">
+
 ![찜하기_소](https://user-images.githubusercontent.com/75279575/168737297-61c6781b-8d91-437a-97be-32802aeb9a46.gif)
 ![찜해제_소](https://user-images.githubusercontent.com/75279575/168737298-376e8037-b153-4132-be83-f8dd1739457a.gif)
+
 </div>
 
 </details>
@@ -119,7 +124,9 @@
 <details>
 <summary>반응형</summary>
 <div markdown="1">
+
 ![반응형_소](https://user-images.githubusercontent.com/75279575/168737275-18ccc135-4416-4b80-96f6-ae655d9b0750.gif)
+
 </div>
 
 </details>
@@ -127,8 +134,10 @@
 <details>
 <summary>프로필 수정 / 회원탈퇴</summary>
 <div markdown="1">
+
 ![프로필수정_소](https://user-images.githubusercontent.com/75279575/168737301-cf2c3ea9-9aa0-468c-bd6a-b7aa3fde20f3.gif)
 ![회원탈퇴_소](https://user-images.githubusercontent.com/75279575/168737304-65f18a36-9b85-473e-b387-7ab5f6de4256.gif)
+
 </div>
 
 </details>
