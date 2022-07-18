@@ -105,6 +105,7 @@ feat/login -> dev
 
 - 아래 형식을 복사해 Github Issue 의 템플릿으로 지정 후 해당 본문은 삭제하시면 됩니다.
 <pre><code>
+
 ### Issue 타입(하나 이상의 Issue 타입을 선택해주세요)
 `기능 추가`
 `기능 삭제`
